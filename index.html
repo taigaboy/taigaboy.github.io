@@ -5,33 +5,39 @@
 <meta property="og:description" content="Hard house DJ from Tokyo. YouTube / SoundCloud / Bookings">
 <meta property="og:image" content="https://yt3.googleusercontent.com/uVUDXrG47D2uX5gCprHEHQ9VswekuqzWd0_DhvKrSsbHkg-81zvbg9ppnY_JsCXO4RF5QF8Xdg=s900-c-k-c0x00ffffff-no-rj">
 <link rel="icon" href="https://yt3.googleusercontent.com/uVUDXrG47D2uX5gCprHEHQ9VswekuqzWd0_DhvKrSsbHkg-81zvbg9ppnY_JsCXO4RF5QF8Xdg=s88-c-k-c0x00ffffff-no-rj">
-<link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500&family=Noto+Sans+JP:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--ink:#f2f4f8;--sub:#9ea3b0;--chrome:linear-gradient(180deg,#ffffff 0%,#cfd4dc 28%,#6f7682 50%,#e9edf2 62%,#a9b0bb 82%,#ffffff 100%)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;min-height:100vh;background:#050507;background-image:radial-gradient(70% 45% at 50% 0%,#2a2f3a 0%,transparent 70%),radial-gradient(40% 30% at 85% 85%,#3b2f55 0%,transparent 70%);color:var(--ink);font:16px/1.6 "Space Grotesk",system-ui,sans-serif;display:flex;justify-content:center;overflow-x:hidden}
-body::before,body::after{content:"\2726";position:fixed;font-size:34px;background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 6px #ffffff66)}
-body::before{top:9%;left:9%}body::after{top:58%;right:8%;font-size:24px}
-main{width:100%;max-width:460px;padding:56px 20px 40px;text-align:center}
-img{width:150px;height:150px;border-radius:50%;object-fit:cover;padding:5px;background:var(--chrome);box-shadow:0 0 30px #ffffff22,0 12px 30px #000}
-h1{font:700 clamp(26px,8vw,38px)/1.1 Syncopate,sans-serif;letter-spacing:.06em;margin:28px 0 10px;color:#c0c4cc}
-p{margin:0;font:400 13px/1 Syncopate,sans-serif;letter-spacing:.55em;color:#c0c4cc;padding-left:.55em}
-nav{display:grid;gap:14px;margin:36px 0}
-a.b{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;min-height:62px;border-radius:999px;font-weight:700;font-size:16px;letter-spacing:.18em;text-transform:uppercase;color:#14161b;background:var(--chrome);text-decoration:none;box-shadow:inset 0 2px 0 #fff,inset 0 -3px 6px #00000055,0 8px 22px #000;transition:transform .15s,filter .15s}
-a.b svg{width:26px;height:26px;fill:#14161b}
-a.b:hover,a.b:focus-visible{transform:translateY(-2px);filter:brightness(1.08) drop-shadow(0 0 10px #ffffff55);outline:none}
-footer{color:var(--sub);font-size:13px;letter-spacing:.08em}
-footer a{color:#e9edf2;font-weight:700;text-decoration:none;border-bottom:1px solid #6f7682}
+:root{
+--brushed:repeating-linear-gradient(0deg,#ffffff0a 0 1px,#00000008 1px 3px),linear-gradient(90deg,#8e9298 0%,#e4e6e9 18%,#b9bcc1 35%,#f4f5f6 52%,#a7abb1 70%,#d9dbde 86%,#8b8f95 100%);
+--pill:repeating-linear-gradient(90deg,#ffffff0a 0 1px,#00000008 1px 3px),linear-gradient(180deg,#f7f8f9 0%,#d3d6da 30%,#9ea2a8 55%,#d9dcdf 78%,#f2f3f4 100%);
+}
+body{margin:0;min-height:100vh;color:#e9ebee;font-family:Lexend,"Noto Sans JP",system-ui,sans-serif;display:flex;justify-content:center;
+background:#141416;background-image:radial-gradient(60% 50% at 50% 30%,#2a2b2f 0%,#141416 70%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-blend-mode:normal}
+main{align-self:flex-start;position:relative;width:100%;max-width:440px;padding:40px 22px 48px;text-align:center}
+.plate{position:absolute;left:50%;top:150px;bottom:30px;width:44%;transform:translateX(-50%);border-radius:22px 22px 6px 6px;background:var(--brushed);box-shadow:inset 0 1px 0 #fff,inset 0 -2px 6px #00000055,0 20px 40px #000c;z-index:0}
+.pic{position:relative;z-index:1;width:170px;height:170px;margin:0 auto;border-radius:50%;padding:7px;background:conic-gradient(from 200deg,#f5f6f7,#8a8e94,#e8eaec,#7d8187,#f5f6f7,#9a9ea4,#f5f6f7);box-shadow:0 10px 26px #000a,inset 0 0 0 1px #ffffff80}
+.pic img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;box-shadow:inset 0 0 0 2px #0006}
+h1{position:relative;z-index:1;margin:46px 0 0;font:300 clamp(44px,13vw,58px)/1 Lexend,sans-serif;letter-spacing:.02em;color:#d7dadd;text-shadow:0 1px 0 #fff6,0 3px 10px #0008}
+.sub{position:relative;z-index:1;margin:12px 0 0;font:300 18px/1 Lexend,sans-serif;letter-spacing:.45em;padding-left:.45em;color:#2b2d31}
+nav{position:relative;z-index:1;display:grid;gap:22px;margin:52px 0 0}
+a.b{display:flex;align-items:center;justify-content:center;gap:12px;height:70px;border-radius:999px;background:var(--pill);color:#1c1d20;text-decoration:none;font:400 23px/1 Lexend,sans-serif;letter-spacing:.01em;border:1px solid #6d7177;box-shadow:inset 0 2px 0 #fff,inset 0 -3px 6px #0004,0 6px 0 #4c4f54,0 14px 24px #000b;transition:transform .12s,box-shadow .12s}
+a.b:hover,a.b:focus-visible{transform:translateY(2px);box-shadow:inset 0 2px 0 #fff,inset 0 -3px 6px #0004,0 4px 0 #4c4f54,0 10px 18px #000b;outline:none}
+a.b svg{width:30px;height:30px}
+footer{position:relative;z-index:1;margin:46px auto 0;width:max-content;max-width:100%;padding:12px 22px;border-radius:6px;background:var(--pill);color:#1c1d20;font:500 13px/1.7 "Noto Sans JP",sans-serif;border:1px solid #6d7177;box-shadow:inset 0 1px 0 #fff,0 8px 16px #000a}
+footer a{display:inline-flex;align-items:center;gap:6px;color:#1c1d20;text-decoration:none;font:500 15px/1 Lexend,sans-serif}
+footer svg{width:16px;height:16px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <main>
-<img src="https://yt3.googleusercontent.com/uVUDXrG47D2uX5gCprHEHQ9VswekuqzWd0_DhvKrSsbHkg-81zvbg9ppnY_JsCXO4RF5QF8Xdg=s400-c-k-c0x00ffffff-no-rj" alt="DJ Taigaboy Official">
+<div class="plate" aria-hidden="true"></div>
+<div class="pic"><img src="https://yt3.googleusercontent.com/uVUDXrG47D2uX5gCprHEHQ9VswekuqzWd0_DhvKrSsbHkg-81zvbg9ppnY_JsCXO4RF5QF8Xdg=s400-c-k-c0x00ffffff-no-rj" alt="dj taigaboy official"></div>
 <h1>dj taigaboy</h1>
-<p>official</p>
+<p class="sub">official</p>
 <nav>
-<a class="b" href="https://www.youtube.com/@DJTaigaboy.official"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>YouTube</a>
-<a class="b" href="https://soundcloud.com/taigaboy"><svg viewBox="0 0 24 24"><path d="M1 14.5v3h1v-3H1zm2-1.5v4.5h1V13H3zm2-1v5.5h1V12H5zm2-.5v6h1v-6H7zm2-1v7h1v-7H9zm2-2.5v9.5h8a4 4 0 0 0 0-8 4 4 0 0 0-1 .1A6 6 0 0 0 11 8z"/></svg>SoundCloud</a>
+<a class="b" href="https://www.youtube.com/@DJTaigaboy.official"><svg viewBox="0 0 24 24"><path fill="#ff0033" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8z"/><path fill="#fff" d="M9.6 15.6V8.4l6.3 3.6z"/></svg>youtube</a>
+<a class="b" href="https://soundcloud.com/taigaboy"><svg viewBox="0 0 24 24"><path fill="#1c1d20" d="M1 14.5v3h1v-3H1zm2-1.5v4.5h1V13H3zm2-1v5.5h1V12H5zm2-.5v6h1v-6H7zm2-1v7h1v-7H9zm2-2.5v9.5h8a4 4 0 0 0 0-8 4 4 0 0 0-1 .1A6 6 0 0 0 11 8z"/></svg>soundcloud</a>
 </nav>
-<footer>お問い合わせ・出演依頼<br><a href="mailto:info@taigaboy.live">info@taigaboy.live</a></footer>
+<footer>お問い合わせ・出演依頼<br><a href="mailto:info@taigaboy.live"><svg viewBox="0 0 24 24" fill="none" stroke="#1c1d20" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@taigaboy.live</a></footer>
 </main>
 </body></html>
